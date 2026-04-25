@@ -14,6 +14,10 @@ export const metadata: Metadata = {
     description: 'Fashion. Culture. Community.',
     type: 'website',
   },
+  icons: {
+    icon: '/dropthevibe_logo.png',
+
+  }
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
