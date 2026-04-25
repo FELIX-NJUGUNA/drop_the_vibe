@@ -26,7 +26,7 @@ export default function AboutPage() {
               Drop the Vibe was born in 2018 from a single frustration: there was no brand speaking the language of the streets with the precision of a fashion house. We set out to change that.
             </p>
             <p className="font-body text-sm text-smoke font-300 leading-relaxed">
-              Every piece we make goes through months of development. The wrong drape, the wrong weight, the wrong silhouette — it doesn't leave the studio. What reaches you is what we'd wear ourselves.
+              {"Every piece we make goes through months of development. The wrong drape, the wrong weight, the wrong silhouette — it doesn't leave the studio. What reaches you is what we'd wear ourselves."}
             </p>
             <div className="hr-drip mt-6" />
           </div>
