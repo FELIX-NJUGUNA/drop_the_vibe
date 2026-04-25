@@ -18,7 +18,7 @@ export default function PhilosophySection() {
               <span className="text-bloom-gradient">The Detail.</span>
             </h2>
             <p className="font-body text-base text-body leading-relaxed max-w-md mb-8">
-              Drop The Vibe started in 2021 as a mood board and a group chat. Now it's a community of 25,000+ people who live fashion, wear culture, and support independent designers.
+              {"Drop The Vibe started in 2021 as a mood board and a group chat. Now it's a community of 25,000+ people who live fashion, wear culture, and support independent designers."}
             </p>
             <div className="flex gap-8 pt-6 border-t border-line">
               {[['25K+', 'Members'], ['128', 'Drops'], ['25+', 'Designers']].map(([v, l]) => (
